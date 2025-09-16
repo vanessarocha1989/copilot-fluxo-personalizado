@@ -30,4 +30,4 @@ Ao final do desafio, criei um Copiloto funcional, com fluxo estruturado, respost
 
 ---
 
-Feito com 💙 por [@vanessarocha](https://github.com/vanessarocha1989)
+Feito com 💙 por [Vanesssa Rocha](https://github.com/vanessarocha1989)
